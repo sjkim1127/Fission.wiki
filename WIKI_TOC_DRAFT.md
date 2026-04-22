@@ -75,8 +75,8 @@ Wiki URL:
 
 ### 10) Release Notes Index
 
-- Link to `docs/changelog/CHANGELOG.md`
-- Link to `docs/changelog/CHANGELOG.ko.md`
+- Link to `docs/changelog/Legacy/CHANGELOG.md`
+- Link to `docs/changelog/new/`
 
 ## Maintenance Notes
 

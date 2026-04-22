@@ -1,3 +1,13 @@
 # Release Notes
 
-Please refer to the primary repository documentation and GitHub Releases for canonical updates, as we have migrated away from maintaining `CHANGELOG.md` directly.
+Release notes are versioned and canonical in the main repository under `docs/changelog/`.
+
+## Repository changelog locations
+
+- Legacy / historical log: `docs/changelog/Legacy/CHANGELOG.md`
+- New (date-stamped) entries: `docs/changelog/new/`
+
+## Also useful
+
+- GitHub Releases (tags + human-facing summaries)
+- Repository `README.md` (high-level capability and maturity notes)

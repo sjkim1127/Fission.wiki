@@ -4,11 +4,13 @@ This page is the entry point for all documentation sources.
 
 ## Repository Docs (Canonical Contracts)
 
-- Classification draft: [`docs/DOCUMENT_CLASSIFICATION_DRAFT.md`](./DOCUMENT_CLASSIFICATION_DRAFT.md)
-- Wiki structure draft: [`docs/WIKI_TOC_DRAFT.md`](./WIKI_TOC_DRAFT.md)
-- Changelog (EN): [`docs/changelog/CHANGELOG.md`](./changelog/CHANGELOG.md)
-- Changelog (KO): [`docs/changelog/CHANGELOG.ko.md`](./changelog/CHANGELOG.ko.md)
-- Contributor guide: [`AGENTS.md`](../AGENTS.md)
+- Contributor guide and repo workflow rules: `AGENTS.md`
+- Architecture: `docs/architecture/ARCHITECTURE.md`
+- CLI reference: `docs/CLI.md`
+- External evaluation path: `docs/EVALUATION.md`
+- Release notes / changelog:
+  - `docs/changelog/Legacy/CHANGELOG.md`
+  - `docs/changelog/new/`
 
 ## GitHub Wiki (Operational/Guide Content)
 

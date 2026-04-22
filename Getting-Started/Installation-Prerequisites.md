@@ -1,9 +1,10 @@
 # Installation Prerequisites
 
 ## Requirements
-- **Rust**: Latest stable toolchain (1.75+ recommended). Install via [rustup](https://rustup.rs/).
+- **Rust**: 1.85+ (latest stable recommended). Install via [rustup](https://rustup.rs/).
 - **Git**: Required for cloning the repository and submodules.
-- **Node.js & Tauri dependencies**: Required if building the `fission-tauri` desktop application (see Tauri's official setup guide).
+- **C/C++ toolchain**: May be required by native dependencies (e.g. `clang` on macOS, `gcc`/`clang` on Linux).
+- **Node.js & Tauri dependencies**: Only required if building the `fission-tauri` desktop application (see Tauri setup docs).
 
 ## Building from Source
 ```bash
@@ -11,4 +12,10 @@ git clone https://github.com/sjkim1127/Fission.git
 cd Fission
 # Build the CLI
 cargo build -p fission-cli --release
+```
+
+The CLI binary will be at:
+
+```text
+target/release/fission_cli
 ```
