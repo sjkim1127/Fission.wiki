@@ -14,7 +14,7 @@ Treat anything outside these roots as **experimental or legacy** unless document
 ## Working copies vs CI
 
 - Developers typically generate artifacts locally beside their checkout.
-- CI jobs may zip or publish subsets—refer to **`upload-artifacts`** steps in `.github/workflows/_reusable/` when chasing missing files.
+- CI jobs may zip or publish subsets—refer to **`upload-artifacts`** steps in `.github/workflows/reusable-*.yml` when chasing missing files.
 
 ## Hygiene expectations
 
