@@ -1,26 +1,50 @@
 # Repository Map
 
-This page is a short orientation map. For contributor workflow and “owner vs consumer” rules, see `AGENTS.md` at the repository root and the crate-local `AGENTS.md` files.
+Orientation map for contributors. Workflow rules live in **`AGENTS.md`** at the repository root and in crate-local **`AGENTS.md`** files—read the nearest child guide before editing specialized directories.
 
-## Core decompiler crates
+## Instruction semantics / lifting
 
-- `crates/fission-sleigh/`: Sleigh-based instruction decode and lift (semantics + CFG skeleton).
-- `crates/fission-pcode/`: Canonical IR (p-code/NIR/HIR), normalization, structuring, and printing.
-- `crates/fission-static/`: Static fact generation and native preparation helpers (service/provider).
-- `crates/fission-decompiler-core/`: Orchestration (engine selection, routing, worker execution, postprocess sequencing).
+- **`crates/fission-sleigh/`**: Sleigh-based decode and lift semantics feeding downstream IR consumers.
 
-## Quality / automation
+## Canonical IR / structuring / rendering
 
-- `crates/fission-automation/`: Quality lanes, regression checks, reporting artifacts (e.g. `nir-check`).
-- `benchmark/`: Corpus configs and benchmark runner (`benchmark/full_benchmark/`), plus checked-in sample binaries.
+- **`crates/fission-pcode/`**: Canonical IR layers (**NIR/HIR**), normalization, structuring algorithms, pseudocode printer.
+
+## Static analysis services
+
+- **`crates/fission-static/`**: Static facts, orchestration helpers, preview routing, postprocess sequencing at the analysis boundary.
+
+## Orchestration core
+
+- **`crates/fission-decompiler-core/`**: Engine routing, worker execution, postprocess pipeline glue.
+
+## Binary loading & data
+
+- **`crates/fission-loader/`**: Binary formats, symbols, sections, strings.
+- **`crates/fission-signatures/`**: Signature datasets and lookup helpers.
+- **`crates/fission-core/`**, **`fission-analysis/`**, **`fission-disasm/`**, **`fission-dynamic/`**: Shared support layers—confirm ownership before semantic changes; they are not shortcuts for structuring fixes.
+
+## Quality & automation
+
+- **`crates/fission-automation/`**: `nir-check`, quality lanes, reporting artifacts aligned with **`NirBuildStats`**.
+- **`benchmark/`**: Corpus manifests, curated binaries, automation + full benchmark runners.
 
 ## Product surfaces
 
-- `crates/fission-cli/`: CLI product surface (`fission_cli`), subcommand model (`info`, `list`, `disasm`, `decomp`, `strings`, `inventory`).
-- `crates/fission-tauri/`: Desktop UI.
+- **`crates/fission-cli/`**: Canonical headless CLI (`fission_cli`).
+- **`crates/fission-tauri/`**: Desktop UI shell (build details: [Tauri desktop workflow](../User-Guides/Tauri-Desktop-Workflow)).
 
-## Supporting crates (selected)
+## Supporting directories
 
-- `crates/fission-loader/`: Binary parsing/loading, symbols, sections, strings.
-- `crates/fission-signatures/`: Signature data and lookup.
-- `crates/fission-core/`, `crates/fission-analysis/`, `crates/fission-disasm/`, `crates/fission-dynamic/`: Shared support layers (not the semantic owner of structuring legality).
+- **`vendor/`**: Reference tooling copies (Ghidra, RetDec, …)—consult licensing constraints before redistribution.
+- **`.github/workflows/`**: CI/CD sources of truth—coordinate doc updates when semantics shift.
+
+## Related wiki pages
+
+- [PR checklist](PR-Checklist)
+- [CI/CD overview](CI-CD-Overview)
+
+## Related repository docs
+
+- [`README.md`](https://github.com/sjkim1127/Fission/blob/main/README.md)
+- [`AGENTS.md`](https://github.com/sjkim1127/Fission/blob/main/AGENTS.md)
