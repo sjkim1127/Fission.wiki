@@ -5,7 +5,7 @@ Release notes are versioned and canonical in the main repository under `docs/cha
 ## Repository changelog locations
 
 - Legacy / historical log: `docs/changelog/Legacy/CHANGELOG.md`
-- New (date-stamped) entries: `docs/changelog/new/`
+- Archived date-stamped engineering logs: `docs/changelog/Legacy/` (`YYYYMMDD_Changelog.md`; formerly under `docs/changelog/new/`)
 
 ## Also useful
 

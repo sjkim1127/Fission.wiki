@@ -10,7 +10,7 @@ Use this checklist before opening or approving pull requests. Authoritative pros
    - `cargo clippy … -D warnings` (respect workspace excludes documented for your area)
    - `cargo test -p <impacted crates>`
 3. If touching telemetry shared with automation, confirm consistency with **`NirBuildStats`** contracts (see `AGENTS.md` table).
-4. For user-visible behavior, cross-check **`docs/CLI.md`** and add changelog notes under **`docs/changelog/new/`** when appropriate.
+4. For user-visible behavior, cross-check **`docs/CLI.md`** and capture notes in the PR / forthcoming **version-scoped** release notes (GitHub Release); archived dated logs are under **`docs/changelog/Legacy/`**.
 5. Prefer **deterministic** behavior for code paths feeding snapshots or automation.
 
 ## Reviewer focus
