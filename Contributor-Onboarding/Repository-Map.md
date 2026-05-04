@@ -22,7 +22,7 @@ Orientation map for contributors. Workflow rules live in **`AGENTS.md`** at the 
 
 - **`crates/fission-loader/`**: Binary formats, symbols, sections, strings.
 - **`crates/fission-signatures/`**: Signature datasets and lookup helpers.
-- **`crates/fission-core/`**, **`fission-analysis/`**, **`fission-disasm/`**, **`fission-dynamic/`**: Shared support layers—confirm ownership before semantic changes; they are not shortcuts for structuring fixes.
+- **`crates/fission-core/`**, **`fission-disasm/`**, **`fission-dynamic/`**: Shared support layers—confirm ownership before semantic changes; they are not shortcuts for structuring fixes.
 
 ## Quality & automation
 
