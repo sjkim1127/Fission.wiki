@@ -14,9 +14,13 @@ Orientation map for contributors. Workflow rules live in **`AGENTS.md`** at the 
 
 - **`crates/fission-static/`**: Static facts, orchestration helpers, preview routing, postprocess sequencing at the analysis boundary.
 
-## Orchestration core
+## Orchestration
 
-- **`crates/fission-decompiler-core/`**: Engine routing, worker execution, postprocess pipeline glue.
+- **`crates/fission-decompiler/`**: Engine routing, workers, Rust-Sleigh bridge; re-exports **`fission-pcode`** IR APIs for CLI/Tauri convenience (`fission_decompiler`).
+
+## Plugins
+
+- **`crates/fission-plugin/`**: Stable traits/metadata in **`contracts`**, plus manager/loader/hooks behind **`interactive_runtime`** (`fission_plugin`).
 
 ## Binary loading & data
 
